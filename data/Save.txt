@@ -1,0 +1,40 @@
+R1
+Wartortle Water 72 92 162 -9 40 18 20 36 2 1
+Hypno Ice 101 135 344 104 43 8 20 0 2 0
+Chansey Ice 88 97 287 287 35 0 20 0 1 0
+Mankey Steel 88 108 226 226 38 0 20 20 1 1
+Staryu Water 52 52 172 172 16 0 20 22 1 1
+Arcanine Fire 55 54 209 209 20 0 20 0 2 0
+NEXT1
+Graveler Earth 82 104 116 -24 19 0 20 25 2 1
+Kabuto Steel 47 0 208 -31 11 0 20 18 1 1
+Mankey Steel 88 0 226 -44 38 0 20 20 1 1
+Hypno Ice 93 0 304 -25 35 0 20 0 2 0
+NEXT2
+Hypno Ice 95 129 314 314 36 0 20 0 2 0
+Staryu Water 54 54 182 182 17 0 20 22 1 1
+Grimer Steel 86 57 232 232 14 0 20 22 1 1
+Weezing Air 68 106 251 251 30 0 20 0 2 0
+Seadra Ice 96 55 316 316 28 0 20 0 2 0
+Omanyte Steel 51 74 283 283 21 0 20 18 1 1
+NEXT3
+Arcanine Fire 57 56 219 219 21 0 20 0 2 0
+Wartortle Water 73 93 167 167 40 0 20 36 2 1
+Seadra Ice 98 57 326 326 29 0 20 0 2 0
+Omanyte Steel 53 76 293 293 22 0 20 18 1 1
+Kabuto Steel 49 77 218 218 12 0 20 18 1 1
+Staryu Water 54 54 182 182 17 0 20 22 1 1
+Abra Steel 44 81 231 231 21 0 20 7 1 1
+Grimer Steel 86 57 232 232 14 0 20 22 1 1
+NEXT4
+Arcanine Fire 57 56 219 219 21 0 20 0 2 0
+Hypno Ice 95 129 314 314 36 0 20 0 2 0
+Seadra Ice 98 57 326 326 29 0 20 0 2 0
+Chansey Ice 90 99 297 297 36 0 20 0 1 0
+Grimer Steel 86 57 232 232 14 0 20 22 1 1
+Arbok Earth 61 87 203 203 16 0 20 0 2 0
+Mankey Steel 90 110 236 236 39 0 20 20 1 1
+Weezing Air 68 106 251 251 30 0 20 0 2 0
+Wartortle Water 73 93 167 167 40 0 20 36 2 1
+Graveler Earth 84 106 126 126 20 0 20 25 2 1
+NEXT5
