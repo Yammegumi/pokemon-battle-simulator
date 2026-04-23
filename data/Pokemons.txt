@@ -130,7 +130,7 @@ Tauros Earth 0 1
 Magikarp Water 15 1
 Gyarados Water 0 2
 Lapras Ice 0 1
-Ditto Steel 0
+Ditto Steel 0 1
 Earthevee Earth 0 1
 Vaporeon Water 0 1
 Steeleon Steel 0 1
